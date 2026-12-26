@@ -2,8 +2,8 @@
 
 Analisis end-to-end data penjualan supermarket sintetis Indonesia: pembersihan data di spreadsheet, query analisis, dashboard interaktif Looker Studio, dan model prediktif keuntungan (Linear Regression vs Random Forest) di Orange.
 
-[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Looker%20Studio-4285F4?logo=google)](https://datastudio.google.com/reporting/a4dc135a-bf9b-46d1-8ff9-4cd593864af9)
-[![Dataset](https://img.shields.io/badge/Dataset-Google%20Sheets-34A853?logo=googlesheets)](https://docs.google.com/spreadsheets/d/1M0WEBJLfNhjqMjOUvbKlGvAaU-AWXwJ_2weWf2bNVFc/edit?usp=sharing)
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Looker%20Studio-4285F4?logo=google)](https://datastudio.google.com/s/p3LGVkMAIos)
+[![Dataset](https://img.shields.io/badge/Dataset-Google%20Sheets-34A853?logo=googlesheets)](https://docs.google.com/spreadsheets/d/1Chs0vyN3Eylg5GRTQJP17hUUobbwe3_1tRkNWVmFo9E/edit?usp=sharing)
 
 ![Dashboard Penjualan](docs/dashboard-1.png)
 
@@ -68,7 +68,7 @@ Contoh insight dari query:
 
 ### 3. Dashboard
 
-[Live Dashboard (Looker Studio)](https://datastudio.google.com/reporting/a4dc135a-bf9b-46d1-8ff9-4cd593864af9)
+[Live Dashboard (Looker Studio)](https://datastudio.google.com/s/p3LGVkMAIos)
 
 KPI utama 2014–2017:
 
